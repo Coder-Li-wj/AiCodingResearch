@@ -1,0 +1,17 @@
+:root {
+  --color-primary: #1677ff;
+  --color-primary-light: #69b1ff;
+  --color-success: #52c41a;
+  --color-warning: #fa8c16;
+  --color-danger: #ff4d4f;
+  --color-purple: #722ed1;
+  --color-pink: #eb2f96;
+  --color-cyan: #13c2c2;
+  --bg-page: #f0f2f5;
+  --bg-card: #ffffff;
+  --text-primary: #333333;
+  --text-secondary: #999999;
+  --text-hint: #bbbbbb;
+  --radius-card: 12px;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
