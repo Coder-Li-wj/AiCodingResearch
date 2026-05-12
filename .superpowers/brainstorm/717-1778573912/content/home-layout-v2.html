@@ -1,0 +1,100 @@
+<h2>首页 — 经营数据看板布局 v2</h2>
+<p class="subtitle">4 个KPI指标卡片 (2×2) + 门店排名列表</p>
+
+<div class="mockup">
+  <div class="mockup-header">首页 HomePage</div>
+  <div class="mockup-body" style="padding:0;background:#f0f2f5;">
+
+    <!-- 顶部渐变区域 -->
+    <div style="background:linear-gradient(135deg,#1677ff,#4096ff,#69b1ff);padding:20px 16px 32px;border-radius:0 0 20px 20px;position:relative;">
+      <div style="display:flex;align-items:center;justify-content:space-between;">
+        <div>
+          <div style="font-size:18px;color:#fff;font-weight:700;">早上好，张店长 👋</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:6px;">2026-05-12 · 朝阳旗舰店</div>
+        </div>
+        <div style="width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,0.25);display:flex;align-items:center;justify-content:center;font-size:22px;border:2px solid rgba(255,255,255,0.4);">👤</div>
+      </div>
+      <!-- 本月概览小条 -->
+      <div style="display:flex;justify-content:space-between;margin-top:20px;background:rgba(255,255,255,0.15);border-radius:10px;padding:10px 16px;">
+        <div style="text-align:center;"><div style="font-size:11px;color:rgba(255,255,255,0.7);">本月营收</div><div style="font-size:16px;color:#fff;font-weight:700;">¥38.6万</div></div>
+        <div style="text-align:center;"><div style="font-size:11px;color:rgba(255,255,255,0.7);">本月订单</div><div style="font-size:16px;color:#fff;font-weight:700;">2,486</div></div>
+        <div style="text-align:center;"><div style="font-size:11px;color:rgba(255,255,255,0.7);">本月排名</div><div style="font-size:16px;color:#fff;font-weight:700;">TOP 12</div></div>
+      </div>
+    </div>
+
+    <!-- KPI 2x2 网格 - 上移覆盖-->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 16px;margin-top:-16px;position:relative;z-index:1;">
+      <div style="background:#fff;border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,0.06);border-top:3px solid #1677ff;">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <div style="width:32px;height:32px;border-radius:8px;background:linear-gradient(135deg,#1677ff,#4096ff);display:flex;align-items:center;justify-content:center;font-size:14px;">💰</div>
+          <span style="font-size:11px;color:#999;">今日营收</span>
+        </div>
+        <div style="font-size:24px;font-weight:700;color:#1677ff;margin:10px 0 4px;">¥12,580</div>
+        <div style="font-size:10px;background:#f6ffed;color:#52c41a;display:inline-block;padding:2px 6px;border-radius:4px;">↑ 12.5% 较昨日</div>
+      </div>
+      <div style="background:#fff;border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,0.06);border-top:3px solid #52c41a;">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <div style="width:32px;height:32px;border-radius:8px;background:linear-gradient(135deg,#52c41a,#73d13d);display:flex;align-items:center;justify-content:center;font-size:14px;">📋</div>
+          <span style="font-size:11px;color:#999;">订单数</span>
+        </div>
+        <div style="font-size:24px;font-weight:700;color:#52c41a;margin:10px 0 4px;">86</div>
+        <div style="font-size:10px;background:#f6ffed;color:#52c41a;display:inline-block;padding:2px 6px;border-radius:4px;">↑ 8.3% 较昨日</div>
+      </div>
+      <div style="background:#fff;border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,0.06);border-top:3px solid #fa8c16;">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <div style="width:32px;height:32px;border-radius:8px;background:linear-gradient(135deg,#fa8c16,#ffc069);display:flex;align-items:center;justify-content:center;font-size:14px;">👥</div>
+          <span style="font-size:11px;color:#999;">客户数</span>
+        </div>
+        <div style="font-size:24px;font-weight:700;color:#fa8c16;margin:10px 0 4px;">62</div>
+        <div style="font-size:10px;background:#fff2e8;color:#fa8c16;display:inline-block;padding:2px 6px;border-radius:4px;">↓ 3.1% 较昨日</div>
+      </div>
+      <div style="background:#fff;border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,0.06);border-top:3px solid #722ed1;">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <div style="width:32px;height:32px;border-radius:8px;background:linear-gradient(135deg,#722ed1,#b37feb);display:flex;align-items:center;justify-content:center;font-size:14px;">🏆</div>
+          <span style="font-size:11px;color:#999;">门店排名</span>
+        </div>
+        <div style="font-size:24px;font-weight:700;color:#722ed1;margin:10px 0 4px;">NO.12</div>
+        <div style="font-size:10px;background:#f9f0ff;color:#722ed1;display:inline-block;padding:2px 6px;border-radius:4px;">↑ 2 名 较上月</div>
+      </div>
+    </div>
+
+    <!-- 排名详情 -->
+    <div style="padding:14px 16px;">
+      <div style="background:#fff;border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <span style="font-size:14px;font-weight:600;color:#333;">门店排名详情</span>
+          <span style="font-size:11px;color:#1677ff;">查看完整榜单 →</span>
+        </div>
+
+        <div style="display:flex;align-items:center;padding:10px 0;border-bottom:1px solid #f5f5f5;">
+          <div style="width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#ffd700,#ffb800);display:flex;align-items:center;justify-content:center;font-size:10px;color:#fff;font-weight:700;">1</div>
+          <span style="flex:1;margin-left:10px;font-size:13px;color:#333;">朝阳旗舰店</span>
+          <span style="font-size:13px;font-weight:600;color:#1677ff;">¥68,420</span>
+        </div>
+        <div style="display:flex;align-items:center;padding:10px 0;border-bottom:1px solid #f5f5f5;">
+          <div style="width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#c0c0c0,#a8a8a8);display:flex;align-items:center;justify-content:center;font-size:10px;color:#fff;font-weight:700;">2</div>
+          <span style="flex:1;margin-left:10px;font-size:13px;color:#333;">海淀中心店</span>
+          <span style="font-size:13px;font-weight:600;color:#1677ff;">¥52,300</span>
+        </div>
+        <div style="display:flex;align-items:center;padding:10px 0;border-bottom:1px solid #f5f5f5;">
+          <div style="width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#cd7f32,#b8700a);display:flex;align-items:center;justify-content:center;font-size:10px;color:#fff;font-weight:700;">3</div>
+          <span style="flex:1;margin-left:10px;font-size:13px;color:#333;">西城主力店</span>
+          <span style="font-size:13px;font-weight:600;color:#1677ff;">¥38,900</span>
+        </div>
+        <div style="display:flex;align-items:center;padding:10px 0;border-bottom:1px solid #f5f5f5;">
+          <div style="width:22px;height:22px;border-radius:50%;background:#f0f0f0;display:flex;align-items:center;justify-content:center;font-size:10px;color:#999;font-weight:700;">4</div>
+          <span style="flex:1;margin-left:10px;font-size:13px;color:#333;">东城社区店</span>
+          <span style="font-size:13px;font-weight:600;color:#1677ff;">¥35,200</span>
+        </div>
+        <div style="display:flex;align-items:center;padding:10px 0;">
+          <div style="width:22px;height:22px;border-radius:50%;background:#f0f0f0;display:flex;align-items:center;justify-content:center;font-size:10px;color:#999;font-weight:700;">5</div>
+          <span style="flex:1;margin-left:10px;font-size:13px;color:#333;">南苑新店</span>
+          <span style="font-size:13px;font-weight:600;color:#1677ff;">¥28,150</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 底部安全区 -->
+    <div style="height:60px;"></div>
+  </div>
+</div>

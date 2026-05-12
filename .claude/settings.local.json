@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openspec instructions:*)",
+      "Bash(node \"h:/projectStudy/aiCodingDemo/docs/superpowers/plans/_append.js\")",
+      "Read(//tmp/**)",
+      "Bash(cp package.json tsconfig.json tsconfig.node.json tsconfig.app.json vite.config.ts index.html env.d.ts \"h:/projectStudy/aiCodingDemo/\")",
+      "Bash(cp -r public \"h:/projectStudy/aiCodingDemo/\")",
+      "Bash(cp -r src \"h:/projectStudy/aiCodingDemo/\")",
+      "Bash(cp package.json tsconfig.json tsconfig.node.json tsconfig.app.json vite.config.ts index.html README.md .gitignore \"h:/projectStudy/aiCodingDemo/\")",
+      "Bash(cp src/main.ts src/App.vue src/style.css \"h:/projectStudy/aiCodingDemo/src/\")",
+      "Bash(cp -r src/assets src/components \"h:/projectStudy/aiCodingDemo/src/\")",
+      "Bash(cp -r .vscode \"h:/projectStudy/aiCodingDemo/\")",
+      "Bash(npm install:*)",
+      "Bash(rm -f src/components/HelloWorld.vue src/style.css src/assets/vue.svg public/vite.svg)",
+      "Bash(mkdir -p src/router src/stores src/views src/components/home src/components/store src/components/messages src/components/profile src/styles)"
+    ]
+  }
+}
