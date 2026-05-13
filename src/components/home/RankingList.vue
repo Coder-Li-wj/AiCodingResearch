@@ -8,7 +8,7 @@ const home = useHomeStore()
   <div class="ranking-card">
     <div class="ranking-title">
       <span>门店排名详情</span>
-      <span class="ranking-more">查看完整榜单 →</span>
+      <router-link to="/leaderboard" class="ranking-more">查看完整榜单 →</router-link>
     </div>
     <div v-for="(item, index) in home.rankings" :key="item.rank"
       class="ranking-item" :class="{ 'last-item': index === home.rankings.length - 1 }">
