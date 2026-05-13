@@ -54,5 +54,5 @@ function goBack() {
 }
 .rank-name { flex: 1; margin-left: 12px; font-size: 14px; color: #333; }
 .rank-revenue { font-size: 14px; font-weight: 600; color: #1677ff; }
-.safe-bottom { height: 20px; }
+.safe-bottom { height: 60px; }
 </style>
