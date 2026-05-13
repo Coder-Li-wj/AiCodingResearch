@@ -1,11 +1,7 @@
 <script setup lang="ts">
 import { useHomeStore } from '../../stores/home'
+import { medalStyle } from '../../utils/medalStyle'
 const home = useHomeStore()
-const medalColors = ['#ffd700', '#c0c0c0', '#cd7f32']
-function medalStyle(i: number) {
-  if (i < 3) return { background: 'linear-gradient(135deg, ' + medalColors[i] + ', ' + medalColors[i] + 'cc)' }
-  return { background: '#f0f0f0', color: '#999' }
-}
 </script>
 
 <template>

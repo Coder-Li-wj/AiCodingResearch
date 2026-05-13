@@ -1,16 +1,10 @@
 <script setup lang="ts">
 import { useHomeStore } from '../stores/home'
 import { useRouter } from 'vue-router'
+import { medalStyle } from '../utils/medalStyle'
 
 const home = useHomeStore()
 const router = useRouter()
-
-const medalColors = ['#ffd700', '#c0c0c0', '#cd7f32']
-
-function medalStyle(i: number) {
-  if (i < 3) return { background: 'linear-gradient(135deg, ' + medalColors[i] + ', ' + medalColors[i] + 'cc)' }
-  return { background: '#f0f0f0', color: '#999' }
-}
 
 function goBack() {
   router.back()
