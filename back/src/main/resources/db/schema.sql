@@ -15,7 +15,17 @@ CREATE TABLE IF NOT EXISTS store_ranking (
     id BIGINT AUTO_INCREMENT PRIMARY KEY,
     store_id BIGINT NOT NULL,
     store_name VARCHAR(100) NOT NULL,
-    rank INT NOT NULL,
+    `rank` INT NOT NULL,
     revenue DECIMAL(12,2) NOT NULL,
     stat_date DATE NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS daily_store_metrics (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    store_id BIGINT NOT NULL,
+    store_name VARCHAR(100) NOT NULL,
+    stat_date DATE NOT NULL,
+    revenue DECIMAL(12,2) NOT NULL DEFAULT 0,
+    orders_count INT NOT NULL DEFAULT 0,
+    customers_count INT NOT NULL DEFAULT 0
 );

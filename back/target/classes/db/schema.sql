@@ -1,0 +1,31 @@
+CREATE TABLE IF NOT EXISTS sys_user (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    name VARCHAR(50) NOT NULL,
+    store_name VARCHAR(100) NOT NULL,
+    store_id BIGINT NOT NULL,
+    phone VARCHAR(20),
+    status TINYINT DEFAULT 1,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS store_ranking (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    store_id BIGINT NOT NULL,
+    store_name VARCHAR(100) NOT NULL,
+    `rank` INT NOT NULL,
+    revenue DECIMAL(12,2) NOT NULL,
+    stat_date DATE NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS daily_store_metrics (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    store_id BIGINT NOT NULL,
+    store_name VARCHAR(100) NOT NULL,
+    stat_date DATE NOT NULL,
+    revenue DECIMAL(12,2) NOT NULL DEFAULT 0,
+    orders_count INT NOT NULL DEFAULT 0,
+    customers_count INT NOT NULL DEFAULT 0
+);

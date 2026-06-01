@@ -13,7 +13,25 @@
       "Bash(cp -r .vscode \"h:/projectStudy/aiCodingDemo/\")",
       "Bash(npm install:*)",
       "Bash(rm -f src/components/HelloWorld.vue src/style.css src/assets/vue.svg public/vite.svg)",
-      "Bash(mkdir -p src/router src/stores src/views src/components/home src/components/store src/components/messages src/components/profile src/styles)"
+      "Bash(mkdir -p src/router src/stores src/views src/components/home src/components/store src/components/messages src/components/profile src/styles)",
+      "Bash(npx openspec:*)",
+      "Bash(mkdir -p \"openspec/changes/full-leaderboard-page/specs/full-leaderboard-page\")",
+      "Bash(mkdir -p \"openspec/changes/full-leaderboard-page/specs/home-page\")",
+      "Bash(npx vue-tsc:*)",
+      "Read(//c/Users/QDM/**)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill -PID 5560 -F)",
+      "Bash(curl -s -X POST http://localhost:8080/api/auth/login -H \"Content-Type: application/json\" -d '{\"username\":\"zhangjianguo\",\"password\":\"123456\"}')",
+      "Bash(curl -s -X POST http://localhost:8080/api/auth/login -H \"Content-Type: application/json\" -d '{\"username\":\"zhangjianguo\",\"password\":\"wrong\"}')",
+      "Bash(curl -s http://localhost:8080/api/home/kpi)",
+      "Bash(awk '{print $5}')",
+      "Bash(xargs -r taskkill -PID -F)",
+      "Bash(curl -s http://localhost:8080/api/home/ranking -H \"Authorization: Bearer test\")",
+      "Skill(openspec-archive-change)",
+      "Skill(openspec-archive-change:*)",
+      "Bash(timeout 30 mvn spring-boot:run)",
+      "Bash(xargs -I{} taskkill //PID {} //F)",
+      "Bash(mvn test *)"
     ]
   }
 }

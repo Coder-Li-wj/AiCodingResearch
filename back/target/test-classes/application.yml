@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:mem:test;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/schema.sql
+      continue-on-error: true
+
+jwt:
+  secret: dGVzdHNlY3JldDEyMzQ1Njc4OTB0ZXN0c2VjcmV0MTIzNDU2Nzg5MA==
+  expiration: 86400000
+
+logging:
+  level:
+    com.demo: debug

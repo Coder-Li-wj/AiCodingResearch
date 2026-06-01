@@ -6,12 +6,15 @@ import com.baomidou.mybatisplus.annotation.TableName;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
+import com.baomidou.mybatisplus.annotation.TableField;
+
 @TableName("store_ranking")
 public class StoreRanking {
     @TableId(type = IdType.AUTO)
     private Long id;
     private Long storeId;
     private String storeName;
+    @TableField("`rank`")
     private Integer rank;
     private BigDecimal revenue;
     private LocalDate statDate;

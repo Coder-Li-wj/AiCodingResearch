@@ -1,0 +1,5 @@
+com\demo\common\ResultTest.class
+com\demo\service\HomeServiceTest.class
+com\demo\service\AuthServiceTest.class
+com\demo\util\JwtUtilTest.class
+com\demo\ApplicationTests.class
