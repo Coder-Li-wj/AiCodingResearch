@@ -1,4 +1,3 @@
-/// <reference types="vitest" />
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import Components from 'unplugin-vue-components/vite'
@@ -21,8 +20,8 @@ export default defineConfig({
   },
   test: {
     environment: 'jsdom',
-    globals: true,
     css: true,
+    setupFiles: ['./vitest.setup.ts'],
     server: {
       deps: {
         inline: ['vant']

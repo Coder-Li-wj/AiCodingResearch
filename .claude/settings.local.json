@@ -31,7 +31,10 @@
       "Skill(openspec-archive-change:*)",
       "Bash(timeout 30 mvn spring-boot:run)",
       "Bash(xargs -I{} taskkill //PID {} //F)",
-      "Bash(mvn test *)"
+      "Bash(mvn test *)",
+      "Bash(npx vitest *)",
+      "Bash(openspec status *)",
+      "Bash(npm uninstall *)"
     ]
   }
 }
