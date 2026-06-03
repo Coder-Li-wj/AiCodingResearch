@@ -27,10 +27,20 @@ export async function request<T>(url: string, options?: RequestInit): Promise<T>
   })
 
   if (res.status === 401) {
-    localStorage.removeItem('token')
-    localStorage.removeItem('user')
-    window.location.href = '/login'
-    throw new Error('未授权，请重新登录')
+    const [{ useAuthStore }, { showToast }, router] = await Promise.all([
+      import('../stores/auth'),
+      import('vant'),
+      import('../router')
+    ])
+
+    useAuthStore().logout()
+
+    showToast('登录已过期，请重新登录')
+
+    const currentPath = router.default.currentRoute.value.fullPath
+    router.default.replace({ name: 'Login', query: { redirect: currentPath } })
+
+    throw new Error('登录已过期，请重新登录')
   }
 
   const json: Result<T> = await res.json()
