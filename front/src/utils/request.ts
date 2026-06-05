@@ -10,6 +10,8 @@ function getToken(): string | null {
   return localStorage.getItem('token')
 }
 
+let handling401 = false
+
 export async function request<T>(url: string, options?: RequestInit): Promise<T> {
   const headers: Record<string, string> = {
     'Content-Type': 'application/json',
@@ -27,20 +29,28 @@ export async function request<T>(url: string, options?: RequestInit): Promise<T>
   })
 
   if (res.status === 401) {
-    const [{ useAuthStore }, { showToast }, router] = await Promise.all([
-      import('../stores/auth'),
-      import('vant'),
-      import('../router')
-    ])
+    if (!handling401) {
+      handling401 = true
+      const [{ useAuthStore }, { showToast }, router] = await Promise.all([
+        import('../stores/auth'),
+        import('vant'),
+        import('../router')
+      ])
 
-    useAuthStore().logout()
+      useAuthStore().logout()
 
-    showToast('登录已过期，请重新登录')
+      showToast('登录已过期，请重新登录')
 
-    const currentPath = router.default.currentRoute.value.fullPath
-    router.default.replace({ name: 'Login', query: { redirect: currentPath } })
-
+      const currentPath = router.default.currentRoute.value.fullPath
+      router.default.replace({ name: 'Login', query: { redirect: currentPath } })
+    }
     throw new Error('登录已过期，请重新登录')
+  }
+
+  if (res.status === 403) {
+    const { showToast } = await import('vant')
+    showToast('无权限访问该资源')
+    throw new Error('无权限访问')
   }
 
   const json: Result<T> = await res.json()

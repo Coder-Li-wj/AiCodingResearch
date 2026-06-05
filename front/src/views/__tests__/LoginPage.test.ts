@@ -23,7 +23,7 @@ function renderComponent() {
     history: createMemoryHistory(),
     routes: [
       { path: '/', name: 'Home', component: { template: '<div>home</div>' } },
-      { path: '/login', component: LoginPage }
+      { path: '/login', name: 'Login', component: LoginPage }
     ]
   })
   return { ...render(LoginPage, { global: { plugins: [pinia, router] } }), router }
@@ -264,5 +264,27 @@ describe('LoginPage - v-model 绑定', () => {
     const input = screen.getByPlaceholderText('请输入密码') as HTMLInputElement
     await user.type(input, 'secret123')
     expect(input.value).toBe('secret123')
+  })
+})
+
+// ============================================================
+// 9. Redirect 回跳（1）
+// ============================================================
+describe('LoginPage - Redirect 回跳', () => {
+  it('登录成功后跳转到 redirect 参数指定的页面', async () => {
+    const user = userEvent.setup()
+    const { router } = renderComponent()
+    await router.push({ name: 'Login', query: { redirect: '/leaderboard' } })
+    await router.isReady()
+
+    mockLogin.mockResolvedValue({ token: 'xxx', userName: 'u1', storeName: 's1' })
+
+    await user.type(screen.getByPlaceholderText('请输入用户名'), 'user1')
+    await user.type(screen.getByPlaceholderText('请输入密码'), 'pass1')
+    await user.click(screen.getByRole('button', { name: '登录' }))
+    await router.isReady()
+
+    expect(mockLogin).toHaveBeenCalledWith('user1', 'pass1')
+    expect(router.currentRoute.value.path).toBe('/leaderboard')
   })
 })

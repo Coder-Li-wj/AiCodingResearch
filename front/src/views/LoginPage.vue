@@ -25,12 +25,18 @@ async function onLogin() {
   loading.value = true
   try {
     await auth.login(username.value.trim(), password.value)
-    router.replace('/')
+    const redirect = router.currentRoute.value.query.redirect as string | undefined
+    const safeRedirect = redirect && isValidRedirect(redirect) ? redirect : '/'
+    router.replace(safeRedirect)
   } catch (e: any) {
     errorMsg.value = e.message || '登录失败，请重试'
   } finally {
     loading.value = false
   }
+}
+
+function isValidRedirect(path: string): boolean {
+  return path.startsWith('/') && !path.startsWith('//')
 }
 </script>
 
