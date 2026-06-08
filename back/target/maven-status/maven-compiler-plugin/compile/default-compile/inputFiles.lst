@@ -11,6 +11,7 @@ H:\projectStudy\aiCodingDemo\back\src\main\java\com\demo\service\HomeService.jav
 H:\projectStudy\aiCodingDemo\back\src\main\java\com\demo\dto\RankingItemResponse.java
 H:\projectStudy\aiCodingDemo\back\src\main\java\com\demo\mapper\DailyStoreMetricMapper.java
 H:\projectStudy\aiCodingDemo\back\src\main\java\com\demo\controller\HealthController.java
+H:\projectStudy\aiCodingDemo\back\src\main\java\com\demo\config\GlobalExceptionHandler.java
 H:\projectStudy\aiCodingDemo\back\src\main\java\com\demo\common\DataInitializer.java
 H:\projectStudy\aiCodingDemo\back\src\main\java\com\demo\config\SecurityConfig.java
 H:\projectStudy\aiCodingDemo\back\src\main\java\com\demo\dto\LoginRequest.java

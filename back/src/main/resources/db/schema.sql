@@ -9,7 +9,7 @@ CREATE TABLE IF NOT EXISTS sys_user (
     status TINYINT DEFAULT 1,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
     updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
-);
+) DEFAULT CHARSET=utf8mb4;
 
 CREATE TABLE IF NOT EXISTS store_ranking (
     id BIGINT AUTO_INCREMENT PRIMARY KEY,
@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS store_ranking (
     `rank` INT NOT NULL,
     revenue DECIMAL(12,2) NOT NULL,
     stat_date DATE NOT NULL
-);
+) DEFAULT CHARSET=utf8mb4;
 
 CREATE TABLE IF NOT EXISTS daily_store_metrics (
     id BIGINT AUTO_INCREMENT PRIMARY KEY,
@@ -28,4 +28,4 @@ CREATE TABLE IF NOT EXISTS daily_store_metrics (
     revenue DECIMAL(12,2) NOT NULL DEFAULT 0,
     orders_count INT NOT NULL DEFAULT 0,
     customers_count INT NOT NULL DEFAULT 0
-);
+) DEFAULT CHARSET=utf8mb4;

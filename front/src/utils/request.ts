@@ -14,7 +14,7 @@ let handling401 = false
 
 export async function request<T>(url: string, options?: RequestInit): Promise<T> {
   const headers: Record<string, string> = {
-    'Content-Type': 'application/json',
+    'Content-Type': 'application/json;charset=UTF-8',
     ...((options?.headers as Record<string, string>) || {})
   }
 
