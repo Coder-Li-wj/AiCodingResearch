@@ -24,11 +24,13 @@ declare module 'vue' {
     ProfileHeader: typeof import('./src/components/profile/ProfileHeader.vue')['default']
     QuickActions: typeof import('./src/components/store/QuickActions.vue')['default']
     RankingList: typeof import('./src/components/home/RankingList.vue')['default']
+    RechargeDialog: typeof import('./src/components/wallet/RechargeDialog.vue')['default']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
     VanButton: typeof import('vant/es')['Button']
     VanIcon: typeof import('vant/es')['Icon']
     VanNavBar: typeof import('vant/es')['NavBar']
+    VanPopup: typeof import('vant/es')['Popup']
     VanTabbar: typeof import('vant/es')['Tabbar']
     VanTabbarItem: typeof import('vant/es')['TabbarItem']
   }

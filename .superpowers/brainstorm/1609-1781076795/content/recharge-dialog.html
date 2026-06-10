@@ -1,0 +1,178 @@
+<h2>充值弹窗布局预览</h2>
+<p class="subtitle">基于 Vant Dialog 组件风格，展示弹窗内各模块的排版效果</p>
+
+<div class="mockup">
+  <div class="mockup-header">充值提醒弹窗 — Vant Dialog 模拟</div>
+  <div class="mockup-body">
+
+    <!-- 弹窗容器 -->
+    <div style="
+      max-width: 360px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    ">
+
+      <!-- 弹窗标题 -->
+      <div style="
+        text-align: center;
+        font-size: 18px;
+        font-weight: 700;
+        color: #323233;
+        padding: 24px 20px 0;
+        line-height: 1.4;
+      ">充值提醒</div>
+
+      <!-- 弹窗内容区域 -->
+      <div style="padding: 16px 20px 0; max-height: 60vh; overflow-y: auto;">
+
+        <!-- 欢迎语 -->
+        <div style="font-size: 14px; color: #323233; line-height: 1.8; margin-bottom: 12px;">
+          <div>尊敬的加盟商朋友：</div>
+          <div style="text-indent: 2em;">由于银行的账号限制，目前只有开通了白名单的户名可进行充值打款。</div>
+        </div>
+
+        <!-- 白名单标题 -->
+        <div style="
+          font-size: 14px;
+          font-weight: 600;
+          color: #1989fa;
+          margin-bottom: 10px;
+          line-height: 1.5;
+        ">当前已开通白名单（可打款）的户名：</div>
+
+        <!-- 户名列表 -->
+        <div style="
+          background: #f7f8fa;
+          border-radius: 8px;
+          padding: 12px 16px;
+          margin-bottom: 16px;
+          font-size: 14px;
+          color: #323233;
+          line-height: 2;
+        ">
+          <div><span style="color: #969799;">户名：</span>钱大妈（广州）供应链有限公司</div>
+          <div><span style="color: #969799;">户名：</span>广州市钱大妈农产品有限公司</div>
+          <div><span style="color: #969799;">户名：</span>钱大妈（深圳）食品有限公司</div>
+        </div>
+
+        <!-- 分隔线 -->
+        <div style="
+          border-top: 1px dashed #ebedf0;
+          margin-bottom: 16px;
+        "></div>
+
+        <!-- 提示文本 -->
+        <div style="
+          font-size: 14px;
+          color: #323233;
+          font-weight: 500;
+          margin-bottom: 14px;
+        ">请复制以下内容前往银行APP转账</div>
+
+        <!-- 银行信息列表 -->
+        <div style="
+          background: #f7f8fa;
+          border-radius: 8px;
+          padding: 12px 16px;
+          font-size: 14px;
+          line-height: 2.4;
+        ">
+
+          <!-- 充值账号 -->
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="color: #646566;">充值账号</span>
+            <span style="display: flex; align-items: center; gap: 8px; color: #323233; font-weight: 500;">
+              30206468399680
+              <span style="
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 24px;
+                height: 24px;
+                border-radius: 4px;
+                background: #1989fa;
+                cursor: pointer;
+              ">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </span>
+            </span>
+          </div>
+
+          <!-- 账户名称 -->
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="color: #646566;">账户名称</span>
+            <span style="display: flex; align-items: center; gap: 8px; color: #323233; font-weight: 500;">
+              广州市钱大妈农产品有限公司
+              <span style="
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 24px;
+                height: 24px;
+                border-radius: 4px;
+                background: #1989fa;
+                cursor: pointer;
+              ">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </span>
+            </span>
+          </div>
+
+          <!-- 收款银行 -->
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="color: #646566;">收款银行</span>
+            <span style="color: #323233; font-weight: 500;">平安银行</span>
+          </div>
+
+          <!-- 收款支行 -->
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="color: #646566;">收款支行</span>
+            <span style="color: #323233; font-weight: 500;">广州分行营业部</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 弹窗底部按钮 -->
+      <div style="padding: 20px; display: flex; gap: 12px;">
+        <button style="
+          flex: 1;
+          height: 44px;
+          border: 1px solid #ebedf0;
+          border-radius: 22px;
+          background: #f7f8fa;
+          color: #646566;
+          font-size: 16px;
+          cursor: pointer;
+        ">取消</button>
+        <button style="
+          flex: 1;
+          height: 44px;
+          border: none;
+          border-radius: 22px;
+          background: #1989fa;
+          color: #fff;
+          font-size: 16px;
+          font-weight: 500;
+          cursor: pointer;
+        ">知道了</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" style="margin-top: 20px;">
+  <h3>设计要点</h3>
+  <ul>
+    <li><strong>标题</strong>：居中加粗，「充值提醒」作为弹窗标题</li>
+    <li><strong>提示文本</strong>：首行顶格，第二行缩进 2em</li>
+    <li><strong>白名单户名</strong>：蓝色标题 + 灰色背景列表，户名标签固定</li>
+    <li><strong>银行信息</strong>：「充值账号」和「账户名称」右侧带蓝色复制按钮</li>
+    <li><strong>底部按钮</strong>：取消（浅灰）+ 知道了（蓝色），圆角胶囊风格</li>
+    <li><strong>组件选型</strong>：使用 Vant 的 <code>van-dialog</code> 或 <code>van-action-sheet</code></li>
+  </ul>
+</div>

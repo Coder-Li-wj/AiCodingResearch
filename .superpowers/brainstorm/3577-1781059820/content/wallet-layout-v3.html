@@ -1,0 +1,166 @@
+<h2>钱包中心 — 布局设计 v3</h2>
+<p class="subtitle">调整背景渐变、入口样式、对齐方式</p>
+
+<div class="mockup">
+  <div class="mockup-header">钱包中心 (移动端 H5, 375px)</div>
+  <div class="mockup-body">
+    <style>
+      .phone { max-width:375px; margin:0 auto; font-family:-apple-system,"PingFang SC",sans-serif; }
+      /* 整体: 蓝渐变到一半, 下面 #f1f1f1 */
+      .page-bg { background:linear-gradient(180deg,#3a7bd5 0%,#7eb3f5 25%,#f1f1f1 25%); min-height:100vh; padding-top:8px; padding-bottom:24px; }
+
+      /* 模块1: 浅蓝渐变一半, 下面渐变到白色; 无分割线 */
+      .balance-card { margin:8px 12px 10px; background:linear-gradient(180deg,#7eb3f5 0%,#b5d4f8 50%,#fff 50%); border-radius:16px; overflow:hidden; color:#fff; }
+      .total-row { padding:18px 16px 12px; text-align:center; }
+      .total-row .t-label { font-size:13px; color:rgba(255,255,255,0.85); }
+      .total-row .t-amount { font-size:36px; font-weight:700; margin:6px 0 2px; letter-spacing:1px; }
+      .triple-row { display:flex; padding:10px 8px 14px; }
+      .triple-item { flex:1; display:flex; flex-direction:column; align-items:center; text-align:center; padding:0 4px; position:relative; }
+      .triple-item + .triple-item { border-left:1px solid rgba(0,0,0,0.08); }
+      .triple-item .ti-label { font-size:11px; color:#666; margin-bottom:6px; }
+      .triple-item .ti-value { font-size:16px; font-weight:700; color:#333; margin-bottom:8px; }
+      .triple-item .ti-btn { border:none; border-radius:14px; padding:5px 14px; font-size:11px; font-weight:500; }
+      .btn-withdraw { background:#4d8de8; color:#fff; }
+      .btn-store { background:#4d8de8; color:#fff; }
+      .btn-recharge { background:#ffd700; color:#333; }
+      .info-dot { display:inline-block; width:13px; height:13px; background:rgba(0,0,0,0.2); border-radius:50%; text-align:center; line-height:13px; font-size:10px; margin-left:3px; cursor:pointer; color:#fff; }
+
+      /* 模块2: 文本左 icon右, 浅色背景 */
+      .entry-section { display:flex; gap:10px; margin:8px 12px; }
+      .entry-card { flex:1; border-radius:12px; padding:14px 12px; display:flex; flex-direction:column; }
+      .entry-red { background:linear-gradient(135deg,#fde8e8,#fce4e4); }
+      .entry-blue { background:linear-gradient(135deg,#e3f0fd,#daeafc); }
+      .entry-card .ec-top { display:flex; justify-content:space-between; align-items:center; }
+      .entry-card .ec-title { font-size:14px; font-weight:600; color:#333; }
+      .entry-card .ec-icon { font-size:24px; }
+      .entry-card .ec-view { font-size:11px; margin-top:8px; color:#999; }
+
+      /* 模块3 */
+      .acct-section { margin:0 12px; }
+      .acct-section .sec-title { font-size:14px; font-weight:600; color:#333; padding:8px 4px; }
+      .acct-card { background:#fff; border-radius:12px; padding:14px 16px; margin-bottom:10px; box-shadow:0 1px 6px rgba(0,0,0,0.06); }
+      .acct-card .row1 { display:flex; justify-content:space-between; align-items:center; }
+      .acct-card .store-name { font-size:15px; font-weight:600; color:#333; }
+      .acct-card .store-balance { font-size:15px; font-weight:700; color:#000; }
+      .acct-card .row2 { display:flex; justify-content:space-between; margin-top:12px; padding:0 8px; }
+      .acct-card .row2 .col { text-align:center; }
+      .acct-card .row2 .col .m-label { font-size:12px; color:#999; }
+      .acct-card .row2 .col .m-val { font-size:15px; font-weight:600; color:#000; margin-top:4px; }
+      .acct-card .row3 { display:flex; justify-content:space-between; margin-top:14px; padding:12px 8px 0; border-top:1px solid #f0f0f0; }
+      .acct-card .row3 span { font-size:13px; color:#1989fa; }
+
+      /* 模块4: 直接在底部, 不用卡片 */
+      .notes { margin:16px 16px 0; }
+      .notes .notes-title { font-size:14px; font-weight:600; color:#333; margin-bottom:6px; }
+      .notes .note-item { font-size:11px; color:#888; line-height:1.9; }
+    </style>
+    <div class="phone">
+      <div class="page-bg">
+
+        <!-- 模块1 -->
+        <div class="balance-card">
+          <div class="total-row">
+            <div class="t-label">总余额（元）</div>
+            <div class="t-amount">52,380.50</div>
+          </div>
+          <div class="triple-row">
+            <div class="triple-item">
+              <span class="ti-label">🏪 门店余额汇总</span>
+              <span class="ti-value">48,000.00</span>
+              <button class="ti-btn btn-withdraw">一键提现</button>
+            </div>
+            <div class="triple-item">
+              <span class="ti-label">💳 充值账号余额</span>
+              <span class="ti-value">4,380.50</span>
+              <button class="ti-btn btn-store">提现到门店</button>
+            </div>
+            <div class="triple-item">
+              <span class="ti-label">需充值汇总 <span class="info-dot">i</span></span>
+              <span class="ti-value" style="color:#e67e22">2,500.00</span>
+              <button class="ti-btn btn-recharge">充值</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 模块2 -->
+        <div class="entry-section">
+          <div class="entry-card entry-red">
+            <div class="ec-top">
+              <span class="ec-title">我的账户</span>
+              <span class="ec-icon">👤</span>
+            </div>
+            <div class="ec-view">查看 &gt;</div>
+          </div>
+          <div class="entry-card entry-blue">
+            <div class="ec-top">
+              <span class="ec-title">银行卡管理</span>
+              <span class="ec-icon">💳</span>
+            </div>
+            <div class="ec-view">查看 &gt;</div>
+          </div>
+        </div>
+
+        <!-- 模块3 -->
+        <div class="acct-section">
+          <div class="sec-title">账户明细</div>
+          <div class="acct-card">
+            <div class="row1">
+              <span class="store-name">朝阳旗舰店</span>
+              <span class="store-balance">28,000.00 &gt;</span>
+            </div>
+            <div class="row2">
+              <div class="col">
+                <div class="m-label">需充值/元</div>
+                <div class="m-val">1,200.00</div>
+              </div>
+              <div class="col">
+                <div class="m-label">待补缴/元</div>
+                <div class="m-val">800.00</div>
+              </div>
+            </div>
+            <div class="row3">
+              <span>提现 &gt;</span>
+              <span>账单明细 &gt;</span>
+              <span>收支明细 &gt;</span>
+            </div>
+          </div>
+          <div class="acct-card">
+            <div class="row1">
+              <span class="store-name">海淀中心店</span>
+              <span class="store-balance">20,000.00 &gt;</span>
+            </div>
+            <div class="row2">
+              <div class="col">
+                <div class="m-label">需充值/元</div>
+                <div class="m-val">1,300.00</div>
+              </div>
+              <div class="col">
+                <div class="m-label">待补缴/元</div>
+                <div class="m-val">700.00</div>
+              </div>
+            </div>
+            <div class="row3">
+              <span>提现 &gt;</span>
+              <span>账单明细 &gt;</span>
+              <span>收支明细 &gt;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 模块4 -->
+        <div class="notes">
+          <div class="notes-title">说明</div>
+          <div class="note-item">
+            1、钱包：资金管理工具的统称，每个加盟商只有一个钱包，每个钱包可以有多个账户<br>
+            2、账户：管理单个门店交易数据的工具，每个门店有且只有一个账户<br>
+            3、总余额：所有账户余额的合计<br>
+            4、充值账号明细：钱包充值与扣款记录明细<br>
+            5、账户待缴款：所有账户待缴款合计<br>
+            6、需充值：所有账户待缴款-钱包余额的值；订货系统自动解锁时间为12:17-24:00，已完成充值且需充值金额为0，将在15-30分钟内自动解锁
+          </div>
+        </div>
+        <div style="height:24px"></div>
+      </div>
+    </div>
+  </div>
+</div>

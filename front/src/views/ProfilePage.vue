@@ -27,7 +27,7 @@ function onLogout() {
     <CreditScore />
     <div class="wallet-entry" @click="$router.push('/wallet')">
       <div class="wallet-entry-left">
-        <span class="wallet-entry-icon">💳</span>
+        <i class="ri-bank-card-line wallet-entry-icon" />
         <div>
           <div class="wallet-entry-title">钱包中心</div>
           <div class="wallet-entry-desc">账户和银行卡都在这里管理啦~</div>

@@ -70,8 +70,8 @@ describe('ProfilePage - 钱包中心入口', () => {
   })
 
   it('渲染钱包图标', () => {
-    renderComponent()
-    expect(screen.getByText('💳')).toBeInTheDocument()
+    const { container } = renderComponent()
+    expect(container.querySelector('.ri-bank-card-line')).toBeInTheDocument()
   })
 
   it('入口卡片包含 wallet-entry 样式类', () => {

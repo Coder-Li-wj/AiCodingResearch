@@ -1,0 +1,170 @@
+<h2>钱包中心 — 布局设计 v2</h2>
+<p class="subtitle">蓝色渐变体系 + 三列并排 + Vant UI 风格</p>
+
+<div class="mockup">
+  <div class="mockup-header">钱包中心 (移动端 H5, 375px)</div>
+  <div class="mockup-body">
+    <style>
+      .phone { max-width:375px; margin:0 auto; font-family:-apple-system,"PingFang SC",sans-serif; }
+      /* 整体蓝渐变背景 */
+      .page-bg { background:linear-gradient(180deg,#3a7bd5,#6ba3f5,#a0c8f8,#d0e4fa,#e8f0f8); min-height:100vh; padding-bottom:24px; }
+      .nav { padding:12px 16px; text-align:center; font-size:17px; font-weight:600; color:#fff; background:transparent; }
+
+      /* 模块1: 余额卡片 - 蓝色系渐变 */
+      .balance-card { margin:8px 12px; background:linear-gradient(180deg,#4d8de8,#73a9f0,#97c2f5); border-radius:16px; overflow:hidden; color:#fff; }
+      .total-row { padding:18px 16px 14px; text-align:center; border-bottom:1px solid rgba(255,255,255,0.2); }
+      .total-row .t-label { font-size:13px; color:rgba(255,255,255,0.75); }
+      .total-row .t-amount { font-size:36px; font-weight:700; margin:6px 0 2px; letter-spacing:1px; }
+      /* 三列并排 */
+      .triple-row { display:flex; padding:14px 8px; }
+      .triple-item { flex:1; display:flex; flex-direction:column; align-items:center; text-align:center; padding:0 6px; position:relative; }
+      .triple-item + .triple-item { border-left:1px solid rgba(255,255,255,0.15); }
+      .triple-item .ti-label { font-size:11px; color:rgba(255,255,255,0.7); margin-bottom:6px; }
+      .triple-item .ti-value { font-size:16px; font-weight:700; margin-bottom:8px; }
+      .triple-item .ti-btn { border:none; border-radius:14px; padding:5px 14px; font-size:11px; font-weight:500; }
+      .btn-withdraw { background:#fff; color:#4d8de8; }
+      .btn-store { background:rgba(255,255,255,0.2); color:#fff; }
+      .btn-recharge { background:#ffd700; color:#333; }
+      .info-dot { display:inline-block; width:13px; height:13px; background:rgba(255,255,255,0.4); border-radius:50%; text-align:center; line-height:13px; font-size:10px; margin-left:3px; cursor:pointer; }
+
+      /* 模块2 */
+      .entry-section { display:flex; gap:10px; margin:8px 12px; }
+      .entry-card { flex:1; border-radius:12px; padding:14px 12px; color:#fff; position:relative; overflow:hidden; }
+      .entry-red { background:linear-gradient(135deg,#e74c3c,#c0392b); }
+      .entry-blue { background:linear-gradient(135deg,#3498db,#2980b9); }
+      .entry-card .ec-icon-row { display:flex; align-items:center; gap:6px; }
+      .entry-card .ec-icon { font-size:20px; }
+      .entry-card .ec-title { font-size:14px; font-weight:600; }
+      .entry-card .ec-view { font-size:11px; margin-top:8px; color:rgba(255,255,255,0.8); }
+
+      /* 模块3 */
+      .acct-section { margin:0 12px; }
+      .acct-section .sec-title { font-size:14px; font-weight:600; color:#333; padding:8px 4px; }
+      .acct-card { background:#fff; border-radius:12px; padding:14px 16px; margin-bottom:10px; box-shadow:0 1px 6px rgba(0,0,0,0.06); }
+      .acct-card .row1 { display:flex; justify-content:space-between; align-items:center; }
+      .acct-card .store-name { font-size:15px; font-weight:600; color:#333; }
+      .acct-card .store-balance { font-size:15px; font-weight:700; color:#000; }
+      .acct-card .row2 { display:flex; justify-content:center; gap:40px; margin-top:12px; }
+      .acct-card .row2 .col { text-align:center; }
+      .acct-card .row2 .col .m-label { font-size:12px; color:#999; }
+      .acct-card .row2 .col .m-val { font-size:15px; font-weight:600; color:#000; margin-top:4px; }
+      .acct-card .row3 { display:flex; justify-content:center; gap:20px; margin-top:14px; padding-top:12px; border-top:1px solid #f0f0f0; }
+      .acct-card .row3 span { font-size:13px; color:#1989fa; }
+
+      /* 模块4 */
+      .notes { margin:12px 12px; background:#fff; border-radius:12px; padding:14px 16px; }
+      .notes .notes-title { font-size:14px; font-weight:600; color:#333; margin-bottom:8px; }
+      .notes .note-item { font-size:12px; color:#666; line-height:1.9; }
+      .notes .note-item b { color:#333; }
+    </style>
+    <div class="phone">
+      <div class="page-bg">
+        <div class="nav">&lt; 钱包中心</div>
+
+        <!-- 模块1: 蓝色渐变余额卡片 -->
+        <div class="balance-card">
+          <div class="total-row">
+            <div class="t-label">总余额（元）</div>
+            <div class="t-amount">52,380.50</div>
+          </div>
+          <div class="triple-row">
+            <div class="triple-item">
+              <span class="ti-label">🏪 门店余额汇总</span>
+              <span class="ti-value">48,000.00</span>
+              <button class="ti-btn btn-withdraw">一键提现</button>
+            </div>
+            <div class="triple-item">
+              <span class="ti-label">💳 充值账号余额</span>
+              <span class="ti-value">4,380.50</span>
+              <button class="ti-btn btn-store">提现到门店</button>
+            </div>
+            <div class="triple-item">
+              <span class="ti-label">需充值汇总 <span class="info-dot">i</span></span>
+              <span class="ti-value" style="color:#ffeaa7">2,500.00</span>
+              <button class="ti-btn btn-recharge">充值</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 模块2: 入口卡片 -->
+        <div class="entry-section">
+          <div class="entry-card entry-red">
+            <div class="ec-icon-row">
+              <span class="ec-icon">👤</span>
+              <span class="ec-title">我的账户</span>
+            </div>
+            <div class="ec-view">查看 &gt;</div>
+          </div>
+          <div class="entry-card entry-blue">
+            <div class="ec-icon-row">
+              <span class="ec-icon">💳</span>
+              <span class="ec-title">银行卡管理</span>
+            </div>
+            <div class="ec-view">查看 &gt;</div>
+          </div>
+        </div>
+
+        <!-- 模块3: 账户明细 -->
+        <div class="acct-section">
+          <div class="sec-title">账户明细</div>
+          <div class="acct-card">
+            <div class="row1">
+              <span class="store-name">朝阳旗舰店</span>
+              <span class="store-balance">28,000.00 &gt;</span>
+            </div>
+            <div class="row2">
+              <div class="col">
+                <div class="m-label">需充值/元</div>
+                <div class="m-val">1,200.00</div>
+              </div>
+              <div class="col">
+                <div class="m-label">待补缴/元</div>
+                <div class="m-val">800.00</div>
+              </div>
+            </div>
+            <div class="row3">
+              <span>提现 &gt;</span>
+              <span>账单明细 &gt;</span>
+              <span>收支明细 &gt;</span>
+            </div>
+          </div>
+          <div class="acct-card">
+            <div class="row1">
+              <span class="store-name">海淀中心店</span>
+              <span class="store-balance">20,000.00 &gt;</span>
+            </div>
+            <div class="row2">
+              <div class="col">
+                <div class="m-label">需充值/元</div>
+                <div class="m-val">1,300.00</div>
+              </div>
+              <div class="col">
+                <div class="m-label">待补缴/元</div>
+                <div class="m-val">700.00</div>
+              </div>
+            </div>
+            <div class="row3">
+              <span>提现 &gt;</span>
+              <span>账单明细 &gt;</span>
+              <span>收支明细 &gt;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 模块4 -->
+        <div class="notes">
+          <div class="notes-title">说明</div>
+          <div class="note-item">
+            1、钱包：资金管理工具的统称，每个加盟商只有一个钱包，每个钱包可以有多个账户<br>
+            2、账户：管理单个门店交易数据的工具，每个门店有且只有一个账户<br>
+            3、总余额：所有账户余额的合计<br>
+            4、充值账号明细：钱包充值与扣款记录明细<br>
+            5、账户待缴款：所有账户待缴款合计<br>
+            6、需充值：所有账户待缴款-钱包余额的值；订货系统自动解锁时间为12:17-24:00，已完成充值且需充值金额为0，将在15-30分钟内自动解锁
+          </div>
+        </div>
+        <div style="height:24px"></div>
+      </div>
+    </div>
+  </div>
+</div>

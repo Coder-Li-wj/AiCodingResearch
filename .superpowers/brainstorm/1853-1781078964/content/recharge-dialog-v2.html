@@ -1,0 +1,183 @@
+<h2>充值弹窗布局预览 v2</h2>
+<p class="subtitle">根据反馈调整：提示文本颜色、白名单表格样式、银行信息区、底部单按钮</p>
+
+<div class="mockup">
+  <div class="mockup-header">充值提醒弹窗 — 修订版</div>
+  <div class="mockup-body">
+
+    <div style="
+      max-width: 360px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    ">
+
+      <!-- 弹窗标题 -->
+      <div style="
+        text-align: center;
+        font-size: 18px;
+        font-weight: 700;
+        color: #323233;
+        padding: 24px 24px 0;
+        line-height: 1.4;
+        margin-bottom: 16px;
+      ">充值提醒</div>
+
+      <!-- 弹窗内容区域 -->
+      <div style="padding: 0 24px; max-height: 55vh; overflow-y: auto;">
+
+        <!-- 欢迎语 - 颜色 #999 -->
+        <div style="font-size: 14px; color: #999; line-height: 1.8; margin-bottom: 14px;">
+          <div>尊敬的加盟商朋友：</div>
+          <div style="text-indent: 2em;">由于银行的账号限制，目前只有开通了白名单的户名可进行充值打款。</div>
+        </div>
+
+        <!-- 白名单标题 -->
+        <div style="
+          font-size: 13px;
+          font-weight: 600;
+          color: #1989fa;
+          margin-bottom: 8px;
+        ">当前已开通白名单（可打款）的户名：</div>
+
+        <!-- 户名列表 - 表格样式 + 斑马纹 -->
+        <div style="
+          border: 1px solid #ebedf0;
+          border-radius: 8px;
+          overflow: hidden;
+          margin-bottom: 16px;
+          font-size: 13px;
+        ">
+          <!-- 表头 -->
+          <div style="
+            display: flex;
+            background: #f7f8fa;
+            font-weight: 600;
+            color: #323233;
+          ">
+            <div style="flex: 0 0 80px; padding: 10px 12px; border-right: 1px solid #ebedf0;">户名</div>
+            <div style="flex: 1; padding: 10px 12px;">名称</div>
+          </div>
+          <!-- 行1 - 白色 -->
+          <div style="display: flex; color: #323233; border-top: 1px solid #ebedf0;">
+            <div style="flex: 0 0 80px; padding: 10px 12px; border-right: 1px solid #ebedf0; color: #646566;">户名</div>
+            <div style="flex: 1; padding: 10px 12px;">钱大妈（广州）供应链有限公司</div>
+          </div>
+          <!-- 行2 - 灰色斑马 -->
+          <div style="display: flex; background: #f7f8fa; color: #323233; border-top: 1px solid #ebedf0;">
+            <div style="flex: 0 0 80px; padding: 10px 12px; border-right: 1px solid #ebedf0; color: #646566;">户名</div>
+            <div style="flex: 1; padding: 10px 12px;">广州市钱大妈农产品有限公司</div>
+          </div>
+          <!-- 行3 - 白色 -->
+          <div style="display: flex; color: #323233; border-top: 1px solid #ebedf0;">
+            <div style="flex: 0 0 80px; padding: 10px 12px; border-right: 1px solid #ebedf0; color: #646566;">户名</div>
+            <div style="flex: 1; padding: 10px 12px;">钱大妈（深圳）食品有限公司</div>
+          </div>
+        </div>
+
+        <!-- 分隔线 -->
+        <div style="
+          border-top: 1px dashed #ebedf0;
+          margin-bottom: 16px;
+        "></div>
+
+        <!-- 银行转账提示 - 加粗 16px -->
+        <div style="
+          font-size: 16px;
+          font-weight: 700;
+          color: #323233;
+          margin-bottom: 14px;
+        ">请复制以下内容前往银行APP转账</div>
+
+        <!-- 银行信息列表 - 无背景 + 灰色复制icon -->
+        <div style="
+          font-size: 14px;
+          line-height: 2.6;
+          margin-bottom: 4px;
+        ">
+
+          <!-- 充值账号 -->
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="color: #646566;">充值账号</span>
+            <span style="display: flex; align-items: center; gap: 8px; color: #323233;">
+              30206468399680
+              <span style="
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 22px;
+                height: 22px;
+                border-radius: 4px;
+                color: #999;
+                cursor: pointer;
+              ">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </span>
+            </span>
+          </div>
+
+          <!-- 账户名称 -->
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="color: #646566;">账户名称</span>
+            <span style="display: flex; align-items: center; gap: 8px; color: #323233;">
+              广州市钱大妈农产品有限公司
+              <span style="
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 22px;
+                height: 22px;
+                border-radius: 4px;
+                color: #999;
+                cursor: pointer;
+              ">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </span>
+            </span>
+          </div>
+
+          <!-- 收款银行 -->
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="color: #646566;">收款银行</span>
+            <span style="color: #323233;">平安银行</span>
+          </div>
+
+          <!-- 收款支行 -->
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="color: #646566;">收款支行</span>
+            <span style="color: #323233;">广州分行营业部</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 底部 - 单按钮铺满 -->
+      <div style="padding: 16px 24px 24px;">
+        <button style="
+          width: 100%;
+          height: 44px;
+          border: none;
+          border-radius: 22px;
+          background: #1989fa;
+          color: #fff;
+          font-size: 16px;
+          font-weight: 500;
+          cursor: pointer;
+        ">确定</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" style="margin-top: 20px;">
+  <h3>修订要点</h3>
+  <ul>
+    <li><strong>提示文本：</strong>颜色改为 <code>#999</code></li>
+    <li><strong>白名单列表：</strong>表格样式，第一列「户名」固定文本，第二列名称，斑马纹交替</li>
+    <li><strong>银行信息：</strong>标题加粗 16px，复制 icon 改为灰色 <code>#999</code>，去除背景</li>
+    <li><strong>底部按钮：</strong>仅一个「确定」按钮，铺满整行</li>
+  </ul>
+</div>

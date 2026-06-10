@@ -1,0 +1,13 @@
+...
+```
+
+And this worked.
+
+Now let me look at my recent failing calls... The issue might be that my tool calls are not properly formatted, or perhaps the content is too long and is being silently rejected.
+
+Actually wait, looking more carefully, I think there might be a UI issue. The Write tool call that "succeeded" had an incredibly long content parameter. Let me check if it actually created a proper file.
+
+Let me try a very small Read call and a very small Write call to see if basic tool usage works.<｜end▁of▁thinking｜>
+
+<｜｜DSML｜｜tool_calls>
+<｜｜DSML｜｜invoke name="Read">
