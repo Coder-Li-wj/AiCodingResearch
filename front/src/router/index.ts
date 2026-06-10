@@ -7,7 +7,8 @@ const routes: RouteRecordRaw[] = [
   { path: '/leaderboard', name: 'Leaderboard', component: () => import('../views/LeaderboardPage.vue'), meta: { title: '完整榜单', requiresAuth: true } },
   { path: '/store', name: 'Store', component: () => import('../views/StorePage.vue'), meta: { tabIndex: 1, title: '门店', requiresAuth: true } },
   { path: '/messages', name: 'Messages', component: () => import('../views/MessagesPage.vue'), meta: { tabIndex: 2, title: '消息', requiresAuth: true } },
-  { path: '/profile', name: 'Profile', component: () => import('../views/ProfilePage.vue'), meta: { tabIndex: 3, title: '我的', requiresAuth: true } }
+  { path: '/profile', name: 'Profile', component: () => import('../views/ProfilePage.vue'), meta: { tabIndex: 3, title: '我的', requiresAuth: true } },
+  { path: '/wallet', name: 'Wallet', component: () => import('../views/WalletPage.vue'), meta: { title: '钱包中心', requiresAuth: true } }
 ]
 
 const router = createRouter({ history: createWebHistory(), routes })
