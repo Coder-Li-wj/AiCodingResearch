@@ -1,4 +1,23 @@
 -------------------------------------------------------------------------------
 Test set: com.demo.ApplicationTests
 -------------------------------------------------------------------------------
-Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.123 s - in com.demo.ApplicationTests
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 6.122 s <<< FAILURE! - in com.demo.ApplicationTests
+contextLoads  Time elapsed: 0.009 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: java.lang.IllegalStateException: Failed to execute CommandLineRunner
+Caused by: org.springframework.jdbc.BadSqlGrammarException: 
+
+### Error querying database.  Cause: org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "SYS_USER" not found (this database is empty); SQL statement:
+SELECT COUNT( * ) AS total FROM sys_user [42104-214]
+### The error may exist in com/demo/mapper/SysUserMapper.java (best guess)
+### The error may involve com.demo.mapper.SysUserMapper.selectCount
+### The error occurred while executing a query
+### SQL: SELECT COUNT( * ) AS total FROM sys_user
+### Cause: org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "SYS_USER" not found (this database is empty); SQL statement:
+SELECT COUNT( * ) AS total FROM sys_user [42104-214]
+; bad SQL grammar []; nested exception is org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "SYS_USER" not found (this database is empty); SQL statement:
+SELECT COUNT( * ) AS total FROM sys_user [42104-214]
+Caused by: org.h2.jdbc.JdbcSQLSyntaxErrorException: 
+Table "SYS_USER" not found (this database is empty); SQL statement:
+SELECT COUNT( * ) AS total FROM sys_user [42104-214]
+

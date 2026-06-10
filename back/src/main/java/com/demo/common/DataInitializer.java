@@ -20,8 +20,23 @@ public class DataInitializer implements CommandLineRunner {
 
     @Override
     public void run(String... args) {
-        Long count = sysUserMapper.selectCount(new LambdaQueryWrapper<>());
-        if (count == 0) {
+        // 确保测试用户始终存在且密码正确
+        SysUser exist = sysUserMapper.selectOne(
+                new LambdaQueryWrapper<SysUser>()
+                        .eq(SysUser::getUsername, "zhangjianguo"));
+        if (exist == null) {
+            // 查找旧测试用户并更新
+            SysUser old = sysUserMapper.selectOne(
+                    new LambdaQueryWrapper<SysUser>()
+                            .eq(SysUser::getUsername, "zhangsan"));
+            if (old != null) {
+                old.setUsername("zhangjianguo");
+                old.setPassword(passwordEncoder.encode("123456"));
+                old.setName("张建国");
+                sysUserMapper.updateById(old);
+                return;
+            }
+            // 全新创建
             SysUser user = new SysUser();
             user.setUsername("zhangjianguo");
             user.setPassword(passwordEncoder.encode("123456"));
@@ -31,6 +46,10 @@ public class DataInitializer implements CommandLineRunner {
             user.setPhone("138****6789");
             user.setStatus(1);
             sysUserMapper.insert(user);
+        } else {
+            // 已存在则刷新密码
+            exist.setPassword(passwordEncoder.encode("123456"));
+            sysUserMapper.updateById(exist);
         }
     }
 }

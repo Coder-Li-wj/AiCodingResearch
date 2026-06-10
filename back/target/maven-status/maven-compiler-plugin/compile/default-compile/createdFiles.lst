@@ -1,12 +1,19 @@
 com\demo\util\JwtUtil.class
 com\demo\mapper\SysUserMapper.class
 com\demo\service\AuthService.class
+com\demo\mapper\StoreAccountMapper.class
+com\demo\entity\Wallet.class
 com\demo\service\HomeService.class
 com\demo\dto\LoginResponse.class
 com\demo\mapper\StoreRankingMapper.class
 com\demo\Application.class
+com\demo\dto\WalletResponse.class
+com\demo\controller\WalletController.class
+com\demo\mapper\WalletMapper.class
 com\demo\mapper\DailyStoreMetricMapper.class
 com\demo\dto\KpiResponse.class
+com\demo\dto\WalletResponse$AccountInfo.class
+com\demo\entity\StoreAccount.class
 com\demo\controller\HealthController.class
 com\demo\config\JwtAuthenticationFilter.class
 com\demo\dto\RankingItemResponse.class
@@ -15,6 +22,7 @@ com\demo\controller\HomeController.class
 com\demo\config\SecurityConfig.class
 com\demo\common\Result.class
 com\demo\common\DataInitializer.class
+com\demo\service\WalletService.class
 com\demo\entity\SysUser.class
 com\demo\controller\AuthController.class
 com\demo\entity\StoreRanking.class

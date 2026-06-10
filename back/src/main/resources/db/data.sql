@@ -1,6 +1,8 @@
--- 清理旧数据（MySQL 持久化场景，避免重复插入）
-DELETE FROM daily_store_metrics;
-DELETE FROM store_ranking;
+-- 清理旧数据（TRUNCATE 重置自增计数器，确保 ID 一致）
+TRUNCATE TABLE daily_store_metrics;
+TRUNCATE TABLE store_ranking;
+TRUNCATE TABLE store_account;
+TRUNCATE TABLE wallet;
 
 -- 门店排名种子数据
 INSERT INTO store_ranking (store_id, store_name, `rank`, revenue, stat_date) VALUES
@@ -52,3 +54,11 @@ CROSS JOIN (
         UNION ALL SELECT 30
     ) nums
 ) d;
+
+-- 钱包种子数据
+INSERT INTO wallet (user_id, recharge_balance) VALUES (1, 4380.50);
+
+-- 门店账户种子数据
+INSERT INTO store_account (wallet_id, store_id, store_name, balance, need_recharge, pending_payment) VALUES
+(1, 1, '朝阳旗舰店', 28000.00, 1200.00, 800.00),
+(1, 2, '海淀中心店', 20000.00, 1300.00, 700.00);

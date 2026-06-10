@@ -1,5 +1,7 @@
-com\demo\common\ResultTest.class
 com\demo\service\HomeServiceTest.class
+com\demo\controller\WalletControllerTest.class
+com\demo\ApplicationTests.class
+com\demo\common\ResultTest.class
+com\demo\service\WalletServiceTest.class
 com\demo\service\AuthServiceTest.class
 com\demo\util\JwtUtilTest.class
-com\demo\ApplicationTests.class
